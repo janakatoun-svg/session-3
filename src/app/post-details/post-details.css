@@ -1,0 +1,10 @@
+.details {
+  border: 2px solid #333;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 10px;
+}
+
+button {
+  padding: 8px 12px;
+}

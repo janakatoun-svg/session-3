@@ -1,0 +1,30 @@
+<h2>Add New Post</h2>
+
+<form [formGroup]="postForm" (ngSubmit)="addPost()">
+
+  <label>Title:</label>
+
+  <input
+    type="text"
+    formControlName="title"
+  >
+
+  <p *ngIf="postForm.get('title')?.invalid && postForm.get('title')?.touched">
+    Title is required and must be at least 5 characters.
+  </p>
+
+  <label>Body:</label>
+
+  <textarea
+    formControlName="body">
+  </textarea>
+
+  <p *ngIf="postForm.get('body')?.invalid && postForm.get('body')?.touched">
+    Body is required and must be at least 20 characters.
+  </p>
+
+  <button type="submit">
+    Add Post
+  </button>
+
+</form>
